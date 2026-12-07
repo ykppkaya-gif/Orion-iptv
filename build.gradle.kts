@@ -47,7 +47,14 @@ android {
             manifest.srcFile("AndroidManifest.xml")
             java.srcDirs(".")
             kotlin.srcDirs(".")
+           sourceSets {
+        getByName("main") {
+            manifest.srcFile("AndroidManifest.xml")
+            java.setSrcDirs(listOf("src"))
+            kotlin.setSrcDirs(listOf("src"))
         }
+    }
+}
     }
 }
 
@@ -60,4 +67,7 @@ dependencies {
     implementation("androidx.media3:media3-exoplayer:1.4.1")
     implementation("androidx.media3:media3-ui:1.4.1")
     implementation("androidx.media3:media3-exoplayer-hls:1.4.1")
+}
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    dependsOn("mergeDebugAssets")
 }
