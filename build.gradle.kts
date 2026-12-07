@@ -41,7 +41,20 @@ android {
 
     composeOptions {
         kotlinCompilerExtensionVersion = "1.5.14"
+     composeOptions {
+        kotlinCompilerExtensionVersion = "1.5.14"
     }
+
+    sourceSets {
+        getByName("main") {
+            manifest.srcFile("AndroidManifest.xml")
+            java.srcDirs(".")
+            kotlin.srcDirs(".")
+        }
+    }
+
+    dependencies {
+}
 }
 
 dependencies {
