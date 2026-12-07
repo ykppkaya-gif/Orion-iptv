@@ -1,4 +1,3 @@
-
 plugins {
     id("com.android.application") version "8.5.2"
     id("org.jetbrains.kotlin.android") version "1.9.24"
@@ -41,8 +40,6 @@ android {
 
     composeOptions {
         kotlinCompilerExtensionVersion = "1.5.14"
-     composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.14"
     }
 
     sourceSets {
@@ -52,9 +49,6 @@ android {
             kotlin.srcDirs(".")
         }
     }
-
-    dependencies {
-}
 }
 
 dependencies {
@@ -67,4 +61,3 @@ dependencies {
     implementation("androidx.media3:media3-ui:1.4.1")
     implementation("androidx.media3:media3-exoplayer-hls:1.4.1")
 }
-
